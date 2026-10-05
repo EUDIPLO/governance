@@ -5,8 +5,11 @@ teams:
     members: []
   - name: lf-staff
     maintainers:
+      - LF-Europe
       - ryjones
-    members: []
+    members:
+      - jwagantall
+      - thelinuxfoundation
 repositories:
   - name: .github
     teams:
