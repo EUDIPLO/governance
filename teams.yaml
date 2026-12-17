@@ -7,6 +7,14 @@ teams:
     maintainers:
       - cre8
     members: []
+  - name: eudiplo-committers
+    maintainers:
+      - cre8
+    members: []
+  - name: eudiplo-triagers
+    maintainers:
+      - cre8
+    members: []
   - name: lf-staff
     maintainers:
       - LF-Europe
@@ -24,6 +32,8 @@ repositories:
     teams:
       eudiplo-admins: admin
       eudiplo-maintainers: maintain
+      eudiplo-committers: write
+      eudiplo-triagers: triage
       lf-staff: admin
     visibility: public
   - name: governance
