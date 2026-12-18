@@ -10,7 +10,8 @@ teams:
   - name: eudiplo-committers
     maintainers:
       - cre8
-    members: []
+    members:
+      - danielmarv
   - name: eudiplo-triagers
     maintainers:
       - cre8
